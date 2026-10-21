@@ -1,0 +1,23 @@
+for loop : 
+
+
+for(initialization; condition; increment/decrement){
+    // code block to be executed
+}
+
+
+while loop
+
+let i = 0;   // initialization
+while(condition){
+    // code block to be executed
+    i++;   // increment/decrement
+}
+
+
+do while loop
+let i = 0;   // initialization
+do{
+    // code block to be executed
+    i++;   // increment/decrement
+}while(condition);
