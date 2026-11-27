@@ -21,3 +21,17 @@ do{
     // code block to be executed
     i++;   // increment/decrement
 }while(condition);
+
+
+
+4. for in loop
+    -> it will use to iterate over the properties of an object.
+
+let obj ={ 
+    key     value 
+    name : "John",
+    age :  30,
+    city : "New York"
+}
+
+5. for of loop
