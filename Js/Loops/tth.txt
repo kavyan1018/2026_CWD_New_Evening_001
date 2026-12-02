@@ -35,3 +35,29 @@ let obj ={
 }
 
 5. for of loop
+
+
+
+-----------------------------------------------
+
+Nested Loops
+
+for(ini; con; inc/dec){
+    for(ini; con; inc/dec){
+        // code block to be executed
+    }
+}
+
+
+while(condition){
+    while(condition){
+        // code block to be executed
+    }
+}
+
+
+do{
+    do{
+        // code block to be executed
+    }while(condition);
+}while(condition);
