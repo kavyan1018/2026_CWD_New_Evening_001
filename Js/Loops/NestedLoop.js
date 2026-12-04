@@ -12,16 +12,33 @@
 // }
 
 
-let i = 1;
+// let i = 1;
 
-do {
+// do {
+//     let str = ""
+
+//     let j = 1;
+//     do {
+//         str = str + "*";
+//         j++;
+//     } while (j <= i);
+//     console.log(str);
+//     i++;
+// } while (i <= 5);
+
+
+
+let i = 5;
+
+while(i >= 1){
     let str = ""
 
     let j = 1;
-    do {
-        str = str + "*";
+    while(j <= i){
+        str += "*";
         j++;
-    } while (j <= i);
+    }
+
     console.log(str);
-    i++;
-} while (i <= 5);
+    i--;
+}
