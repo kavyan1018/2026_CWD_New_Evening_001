@@ -1,0 +1,61 @@
+JAVASCRIPT - PATTERN PRACTICE
+
+1. Decreasing Triangle
+
+* * * * *
+* * * *
+* * *
+* *
+*
+
+2. Right-Aligned Triangle
+
+        *
+      * *
+    * * *
+  * * * *
+* * * * *
+
+3. Reverse Right-Aligned Triangle
+
+* * * * *
+  * * * *
+    * * *
+      * *
+        *
+
+4. Pyramid
+
+    *
+   * *
+  * * *
+ * * * *
+* * * * *
+
+5. Reverse Pyramid
+
+* * * * *
+ * * * *
+  * * *
+   * *
+    *
+
+6. Hollow Square
+
+* * * * *
+*       *
+*       *
+*       *
+* * * * *
+
+7. Diamond
+
+    *
+   * *
+  * * *
+ * * * *
+* * * * *
+ * * * *
+  * * *
+   * *
+    *
