@@ -1,0 +1,31 @@
+string -> collection of multiple characters that can be manipulated as a single entity. 
+
+string : 
+    ""
+    ''
+    `` 
+
+string -> array index 
+
+methods : 
+    charAt()
+    charCodeAt()
+    concat()
+    endsWith()
+    includes()
+    indexOf()
+    lastIndexOf()
+    match()
+    repeat()
+    replace()
+    search()
+    slice()
+    split()
+    startsWith()
+    substring()
+    toLowerCase()
+    toUpperCase()
+    len()
+    trim()
+    padStart()
+    padEnd()
